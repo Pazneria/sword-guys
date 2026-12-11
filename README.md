@@ -1,6 +1,6 @@
 # Sword Guys
 
-Fresh rebuild of **Sword Guys** as a fullscreen browser RPG foundation.
+The public game and guide now forward to [The Rain Post](https://pazneria.github.io/the-rain-post/) and its [player guide](https://pazneria.github.io/the-rain-post/wiki/). The postbuild script changes the two entry pages in the generated dist folder. Run `npm run dev` for the original Sword Guys game and local guide. Existing saves are untouched.
 
 ## Player Guide
 
